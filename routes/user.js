@@ -1,0 +1,11 @@
+const express = require('express');
+const router = express.Router();
+
+//get all users
+router.get('/', (req, res) => {
+    res.status(200).json({message: 'Hello World'});
+});
+
+
+
+module.exports = router;
